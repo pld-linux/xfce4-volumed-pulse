@@ -1,12 +1,12 @@
 Summary:	Volume management daemon for XFCE
 Summary(pl.UTF-8):	Demon poziomu dźwięku XFCE
 Name:		xfce4-volumed-pulse
-Version:	0.3.0
+Version:	0.3.1
 Release:	1
 License:	GPL v3
 Group:		Applications/System
 Source0:	https://archive.xfce.org/src/apps/xfce4-volumed-pulse/0.3/%{name}-%{version}.tar.xz
-# Source0-md5:	b9c4388ad911a7d1b251abe52a402e83
+# Source0-md5:	879ce86786135e44d54ab9814cb8b277
 URL:		https://launchpad.net/xfce4-volumed-pulse
 BuildRequires:	glib2-devel >= 1:2.66.0
 BuildRequires:	gtk+3-devel >= 3.24.0
